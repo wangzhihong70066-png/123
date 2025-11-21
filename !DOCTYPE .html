@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Wine Beef Stew Strategic Plan</title>
+    <style>
+        :root {
+            --primary-color: #800020; /* Burgundy Red */
+            --secondary-color: #2C3E50; /* Navy Blue */
+            --accent-color: #E67E22; /* Carrot Orange */
+            --bg-color: #F4F6F7;
+            --text-color: #333333;
+            --paper-color: #FFFFFF;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+            font-size: 20px; /* Base font size > 18px as requested */
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: var(--paper-color);
+            padding: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            border-top: 10px solid var(--primary-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 36px;
+            text-align: center;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            font-weight: 900;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            font-size: 28px;
+            background-color: #e8eef2;
+            padding: 10px 20px;
+            border-left: 8px solid var(--accent-color);
+            margin-top: 40px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .meta-info {
+            display: flex;
+            justify-content: space-around;
+            background: var(--secondary-color);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 22px;
+        }
+
+        .meta-item strong {
+            display: block;
+            font-size: 16px;
+            opacity: 0.8;
+            text-transform: uppercase;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .ingredient-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .ingredient-group {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            background: #f9f9f9;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+
+        .checkbox-item input {
+            width: 25px;
+            height: 25px;
+            margin-right: 15px;
+            accent-color: var(--primary-color);
+        }
+
+        .step-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: var(--primary-color);
+        }
+
+        .step-number {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            background: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .risk-alert {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 20px;
+            border: 2px solid #ffeeba;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        .risk-title {
+            font-weight: bold;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+        }
+
+        .risk-title::before {
+            content: "⚠️";
+            margin-right: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 18px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        /* Print specific styles */
+        @media print {
+            body { background: white; }
+            .container { box-shadow: none; border: 1px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Project: Classic Boeuf Bourguignon<br><span style="font-size: 24px; font-weight: normal;">紅酒燉牛肉決策執行計畫書</span></h1>
+
+        <div class="meta-info">
+            <div class="meta-item">
+                <strong>準備時間 (Prep)</strong>
+                30 分鐘
+            </div>
+            <div class="meta-item">
+                <strong>執行時間 (Cook)</strong>
+                2.5 ~ 3 小時
+            </div>
+            <div class="meta-item">
+                <strong>份量 (Yield)</strong>
+                4-6 人份 (董事會規模)
+            </div>
+        </div>
+
+        <p style="font-size: 22px; border-left: 5px solid #800020; padding-left: 15px; background: #fdfdfd;">
+            <strong>執行摘要：</strong>本專案旨在透過時間與溫度的控制，將結締組織豐富的牛肋條轉化為入口即化的膠質。核心策略在於「分批進場」（分次煎肉）與「長期持有」（小火慢燉）。
+        </p>
+
+        <h2>1. 資產配置 (Ingredients)</h2>
+        <div class="ingredient-group">
+            <div>
+                <h3>核心資產 (Core Assets)</h3>
+                <div class="checkbox-item"><input type="checkbox"> 牛肋條或牛腱 (Chuck/Brisket) - 1 kg (切 4-5cm 大塊)</div>
+                <div class="checkbox-item"><input type="checkbox"> 培根 (Bacon) - 150g (切丁，提供油脂基底)</div>
+                <div class="checkbox-item"><input type="checkbox"> 麵粉 (All-purpose flour) - 2 大匙 (增稠用)</div>
+            </div>
+            <div>
+                <h3>流動性資產 (Liquidity & Aromatics)</h3>
+                <div class="checkbox-item"><input type="checkbox"> 紅酒 (Dry Red Wine) - 500ml (不甜的品種，如 Merlot 或 Cabernet)</div>
+                <div class="checkbox-item"><input type="checkbox"> 牛高湯 (Beef Stock) - 300~500ml</div>
+                <div class="checkbox-item"><input type="checkbox"> 番茄糊 (Tomato Paste) - 1 大匙</div>
+                <div class="checkbox-item"><input type="checkbox"> 月桂葉、百里香 (Thyme/Bay leaf) - 適量</div>
+            </div>
+        </div>
+        <div class="ingredient-group" style="margin-top: 20px;">
+            <div>
+                <h3>配菜組合 (Vegetables)</h3>
+                <div class="checkbox-item"><input type="checkbox"> 洋蔥 - 1 顆 (切丁)</div>
+                <div class="checkbox-item"><input type="checkbox"> 紅蘿蔔 - 2 根 (滾刀塊)</div>
+                <div class="checkbox-item"><input type="checkbox"> 西洋芹 - 1 根 (切段，選用)</div>
+                <div class="checkbox-item"><input type="checkbox"> 蘑菇 - 200g (對切，最後放入)</div>
+            </div>
+        </div>
+
+        <h2>2. 執行流程 (SOP)</h2>
+
+        <div class="step-card">
+            <div class="step-number">1</div>
+            <strong>前置煸油 (Fat Rendering)：</strong><br>
+            冷鍋放入培根，中小火逼出油脂至焦脆。取出培根，保留鍋底油脂（這是美味的基石）。
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">2</div>
+            <strong>資產增值 (Searing the Beef)：</strong><br>
+            <span style="color:#c0392b; font-weight:bold;">[關鍵節點]</span> 用鍋中培根油，轉中大火，分批放入牛肉塊。
+            <br>目標：每一面都要煎到深褐色（梅納反應）。切勿一次全下，否則鍋溫下降會變成「水煮」，導致專案失敗。煎好後取出備用。
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">3</div>
+            <strong>炒香基底 (Sautéing Aromatics)：</strong><br>
+            原鍋放入洋蔥、紅蘿蔔，炒至洋蔥透明微黃。加入番茄糊拌炒 1 分鐘（去除鐵罐味，釋放茄紅素）。
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">4</div>
+            <strong>去渣與整合 (Deglazing & Assembly)：</strong><br>
+            倒入紅酒，用木鏟刮起鍋底的焦香物質（Fond）。讓酒精煮沸揮發約 2-3 分鐘。
+            <br>隨後將牛肉、培根回鍋，撒入麵粉拌勻（幫助醬汁濃稠），加入牛高湯（需淹過食材）、香草束。
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">5</div>
+            <strong>長期持有 (Slow Braising)：</strong><br>
+            大火煮滾後，立即轉<strong>「極小火」</strong>，蓋上鍋蓋。
+            <br>燉煮時間：約 2 ~ 2.5 小時。直到叉子可以輕易穿透牛肉，且肉質不散爛。
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">6</div>
+            <strong>最後調整 (Finishing)：</strong><br>
+            起鍋前 20 分鐘，另起一鍋用奶油炒香蘑菇（避免出水影響醬汁濃度），再倒入燉鍋中合煮。試吃味道，用鹽與黑胡椒進行最終調校。
+        </div>
+
+        <div class="risk-alert">
+            <div class="risk-title">風險管理與策略備註 (Risk Management)</div>
+            <ul>
+                <li><strong>酸度過高風險：</strong>若紅酒單寧過重導致成品偏酸，可加入一小塊「黑巧克力」或少許糖，進行對沖平衡。</li>
+                <li><strong>燒焦風險：</strong>每 45 分鐘需開蓋輕輕攪拌鍋底，確認澱粉未沉澱焦黑。</li>
+                <li><strong>最佳賞味期：</strong>此料理具備「隔夜增值」特性。冷藏一晚後，風味融合度會提升 20%，適合提前佈局。</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Generated by Gemini | Designed for Strategic Decision Makers</p>
+            <p><i>Recommended Pairing: Mashed Potatoes or Sourdough Bread</i></p>
+        </div>
+    </div>
+
+</body>
+</html>
